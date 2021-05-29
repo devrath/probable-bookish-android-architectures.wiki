@@ -7,6 +7,10 @@ To overcome the drawbacks of `MVC` `controller` overloading with the business lo
 | [MVP + Repository Pattern block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp--repository-pattern-block-diagram) |
 | [Using the android architecture component in MVP](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#using-the-android-architecture-component-in-mvp) |
 
+
+***
+
+
 ### `MVP` block diagram
 <p align="center">
   <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvp_architecture_simple.png">
