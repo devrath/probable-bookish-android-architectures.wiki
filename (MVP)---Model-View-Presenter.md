@@ -17,4 +17,12 @@ To overcome the drawbacks of `MVC` `controller` overloading with the business lo
   <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvp_architecture_repository_pattern.png">
 </p>
 
+* A `repository` is used to manage the data from `API` and `loacal database`.
+* We condider **`Model`** **=** **`Repository`** **+** **`API`** **+** **`Local Database`**
+
+### Using the android architecture component in MVP?
+* Why not - of course, yes.
+* Instead of the `contract` that exists between `view` and `presenter`, We can use a `LiveData` 
+
+
 
