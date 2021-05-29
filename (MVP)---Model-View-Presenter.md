@@ -1,11 +1,11 @@
 ## Improvement from MVC to a better Architecture
 To overcome the drawbacks of `MVC` `controller` overloading with the business logic. Modifications were done to segregate it to a better representation of architecture called `Model-View-Presenter`.
 
-| []() |
+| **`Contents`** |
 | ---- |
 | [MVP block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp-block-diagram) |
 | [MVP + Repository Pattern block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp--repository-pattern-block-diagram) |
-| [Using the android architecture component in MVP]() |
+| [Using the android architecture component in MVP](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#using-the-android-architecture-component-in-mvp) |
 
 ### `MVP` block diagram
 <p align="center">
