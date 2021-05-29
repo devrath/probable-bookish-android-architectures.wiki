@@ -1,6 +1,12 @@
 ## Improvement from MVC to a better Architecture
 To overcome the drawbacks of `MVC` `controller` overloading with the business logic. Modifications were done to segregate it to a better representation of architecture called `Model-View-Presenter`.
 
+| []() |
+| ---- |
+| [MVP block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp-block-diagram) |
+| [MVP + Repository Pattern block diagram]() |
+| [Using the android architecture component in MVP]() |
+
 ### `MVP` block diagram
 <p align="center">
   <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvp_architecture_simple.png">
@@ -20,7 +26,7 @@ To overcome the drawbacks of `MVC` `controller` overloading with the business lo
 * A `repository` is used to manage the data from `API` and `loacal database`.
 * We condider **`Model`** **=** **`Repository`** **+** **`API`** **+** **`Local Database`**
 
-### Using the android architecture component in MVP?
+### Using the android architecture component in MVP
 * Why not - of course, yes.
 * Instead of the `contract` that exists between `view` and `presenter`, We can use a `LiveData` 
 
