@@ -19,14 +19,16 @@
 <p align="center">
   <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvvm_repository_pattern.png">
 </p>
-
+* `MVVM` handles the interaction between `view` and the `view model` in a specific way. 
+* The `view-model` gethers the data from the `model` and provides to view in a specific way.
+* The `view` sends the events to the `view-model` and updates the `model`.
 
 ### `MVVM + Repository Pattern` block diagram
 <p align="center">
   <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvp_architecture_repository_pattern.png">
 </p>
+* The `MVVM` can easily be upgraded with additional pattern such as `repository pattern`.
+* The repository helps to manage data from `local-databse` and `remote data-store`.
 
-
-### Using the android architecture component in MVVM
-* Why not - of course, yes.
-* Instead of the `contract` that exists between `view` and `presenter`, We can use a `LiveData` 
+### Updates to view layer from view-model
+* We can use `live data` to update the `view` from `view-model`.
