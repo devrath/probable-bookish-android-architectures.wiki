@@ -4,4 +4,6 @@
 
 | **`Content`** |
 | ------------- |
-| description |
+| [Setting up the contract between View and the Presenter]() |
+
+## Communicating between view and view-model
