@@ -11,7 +11,7 @@
 | [How MVI works](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-mvi-works) |
 | [Overview representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
 | [Detailed representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#detailed-representation-of-mvi) |
-| [Immutable State]() |
+| [Immutable State](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#immutable-state) |
 
 ## `MVI` specific concepts 
 * Uni-directional data flow. 
