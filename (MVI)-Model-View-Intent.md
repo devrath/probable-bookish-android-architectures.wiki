@@ -11,6 +11,7 @@
 | [How MVI works](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-mvi-works) |
 | [Overview representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
 | [Detailed representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#detailed-representation-of-mvi) |
+| [Immutable State]() |
 
 ## `MVI` specific concepts 
 * Uni-directional data flow. 
@@ -53,3 +54,25 @@
 <p align="center">
   <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvi_det.png">
 </p>
+
+* We interpret the user intents as actions that have to be taken inside our application.
+* We perform this translation from intent to action in order to take data within our application.
+* This translation will take users to the repository part, which is network-based, local storage based or both.
+* We use processors to perform actions on our data.
+* The processors produce a result. 
+* At this point, the user intent is translated into a result.
+* Now we need to get the results back to the user.
+
+## Immutable State
+* Here is the idea of state comes into the picture.
+* State is the current status of all the information shown to the user.
+* In the High level of android application state include `loading state`, `empty state` or `state of particular data`.
+* As the events occur, the states are continuously updated based on the events that have occurred.
+* Instead of maintaining the states as mutable objects in our system, In MVI a new state is calculated for each new event that occurs.
+* **`NewState`** = **`PreviousState`** + **`Results`**
+* The process of combining the states with results is called MVI in android.
+* The new state is passed along the android app which renders the UI to the user
+* Due to this the state is never mutable, instead, it's recalculated and passed to the view for rendering.
+* one of the sources of bugs in software is mutable states. - > Now by using immutable state -> We can eliminate the source of many bugs in software using MVI.
+
+### There is always unidirectional flow dow data in the MVI
