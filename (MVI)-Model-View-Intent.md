@@ -14,3 +14,14 @@
 * Immutable state.
 * User as a function.
 * Its way of simplifying the flow of information which leads to a comprehensive and systematic approach to architecture.
+
+## How the concept of MVI came into existence
+* Many of the advancements in recent times comes from the `web-development` world.
+* Some namely `react`, `redux`, `flux`, use **`event-driven`** and **`functional`** way of solving things.
+* They give a unique perspective on how to manage **`mutable state`**.
+* Such representation fits into `mobile development applications`.
+* `MVI` is closely associated with `cycle.js` from the web development world.
+
+
+
+
