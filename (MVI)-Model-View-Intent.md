@@ -9,7 +9,7 @@
 | [`MVI` specific concepts ](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#mvi-specific-concepts) |
 | [How the concept of MVI came into existence](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-the-concept-of-mvi-came-into-existence) |
 | [How MVI works](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-mvi-works) |
-| [Overview representation of mvi]() |
+| [Overview representation of mvi](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
 
 ## `MVI` specific concepts 
 * Uni-directional data flow. 
@@ -38,6 +38,14 @@
 
 ### In `MVI` user takes a central role in expressing their intents(intention).
 
-## Overview representation of mvi
+## Overview representation of MVI
+<p align="center">
+  <img  width = 300, height = 300 src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/overview_representation.png">
+</p>
+* Application starts up and user starts interacting with it.
+* We call user interation intents meaning users intents on something to occur based on how they interact with the application. They might `type a text` or `click a button`.
+* Our software does something interesting using the intents(intention) of the user and models the data and the output is sent back to the user.
+* Thus there are **`intents as input**` and **`results as output`**.
+
 
 
