@@ -4,9 +4,9 @@ Welcome to the probable-bookish-android-architectures wiki!
 | | Wiki |
 | - | ---- |
 | **`1`** | [**````Need of architecture in application````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/Need-of-architecture-in-application) |
-| **`2`** | [**````MVC````**]() |
-| **`3`** | [**````MVP````**]() |
-| **`4`** | [**````MVVM````**]() |
+| **`2`** | [**````MVC````**](https://github.com/devrath/probable-bookish-android-architectures/wiki#mvc) |
+| **`3`** | [**````MVP````**](https://github.com/devrath/probable-bookish-android-architectures/wiki#mvp) |
+| **`4`** | [**````MVVM````**](https://github.com/devrath/probable-bookish-android-architectures/wiki#mvvm) |
 
 ***
 
@@ -16,7 +16,7 @@ Welcome to the probable-bookish-android-architectures wiki!
 | [**````MVC usage in application development````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVC-usage-in-application-development) |
 
 ## **`MVP`**
-| About MVP |
+| About MVVM |
 | --------- |
 | [**````(MVP) Model View Presenter````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter) |
 | [**````(MVP) Code Summary````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVP-code-summary) |
