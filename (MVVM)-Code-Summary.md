@@ -4,7 +4,11 @@
 
 | **`Content`** |
 | ------------- |
-| [```Setting up the contract between View and the Presenter```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#communicating-between-view-and-view-model) |
+| [```What is Live Data```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#communicating-between-view-and-view-model) |
+| [```Communicating between view and view-model```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#communicating-between-view-and-view-model) |
+| [```Communicating between view-model and the repository```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#communicating-between-view-and-view-model) |
+
+## What is Live Data
 
 ## Communicating between view and view-model
 * When we want to call a method in `view-model`, We call a public function in the `view-model` that delegates the control to the `repository`.
@@ -12,4 +16,8 @@
 * When you update `live data`, all the `observers` of the `live-data are notified.
 * Since the `live-data` observer is present in `activity/fragment`, Control is received in `view` and we can update the view.
 
- 
+## Communicating between view-model and the repository
+* Since the `view-model` has access to the repository reference we can call the methods in the repository
+* We can have a `contract` implemented in the repository similar to our `MVP` representation to communicate between the `view-model` and `repository`.
+* Now if we want to send a `callback` from `repository` to the `view-model` just we use the `contract`, the callback we which can be set in the repository using the `init()` method in `view-model`.
+
