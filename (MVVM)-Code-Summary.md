@@ -4,17 +4,20 @@
 
 | **`Content`** |
 | ------------- |
-| [```What is Live Data```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#communicating-between-view-and-view-model) |
+| [```What is Live Data```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#what-is-live-data) |
 | [```Communicating between view and view-model```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#communicating-between-view-and-view-model) |
 | [```Communicating between view-model and the repository```](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary#communicating-between-view-and-view-model) |
 
 ## What is Live Data
+* LiveData is an observable data holder class. 
+* Unlike a regular observable, `LiveData` is `lifecycle-aware`, meaning it respects the `lifecycle` of other app components, such as `activities`, `fragments`, or `services`. 
+* This awareness ensures `LiveData` only updates app component `observers` that are in an active `lifecycle state`.
 
 ## Communicating between view and view-model
 * When we want to call a method in `view-model`, We call a public function in the `view-model` that delegates the control to the `repository`.
 * Once the data is retrieved from the `repository`, we just update the `live-data in the view model.
 * When you update `live data`, all the `observers` of the `live-data are notified.
-* Since the `live-data` observer is present in `activity/fragment`, Control is received in `view` and we can update the view.
+* Since the `LiveData` observer is present in `activity/fragment`, Control is received in `view` and we can update the view.
 
 ## Communicating between view-model and the repository
 * Since the `view-model` has access to the repository reference we can call the methods in the repository
