@@ -27,7 +27,7 @@ Welcome to the probable-bookish-android-architectures wiki!
 | --------- |
 | [**````(MVVM) Model View View-Model````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Model-View-View-Model) |
 | [**````(MVVM) Code Summary````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary) |
-
+| [**````(MVVM) Advantages````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Advantages) |
 
 
 
