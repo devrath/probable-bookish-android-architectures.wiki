@@ -7,10 +7,9 @@
 | [```Setting up the contract between View and the Presenter```](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVP-Code-Summary#setting-up-the-contract-between-view-and-the-presenter) |
 | [```Defining the base presenter for the concrete classes```](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVP-Code-Summary#defining-the-base-presenter-for-the-concrete-classes) |
 | [```Setting up the contract in view and presenter```](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVP-Code-Summary#setting-up-the-contract-in-view-and-presenter) |
-
+| [Communicating between presenter and repository](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVP-Code-Summary#communicating-between-presenter-and-repository) |
 
 ***
-
 
 ## Setting up the contract between `View` and the `Presenter`
 * `Common Interface as contract` -> We create an `interface` class, The interface created has `2 nested children` `interfaces`.
