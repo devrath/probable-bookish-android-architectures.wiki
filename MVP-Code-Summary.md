@@ -9,6 +9,9 @@
 | [```Setting up the contract in view and presenter```](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVP-Code-Summary#setting-up-the-contract-in-view-and-presenter) |
 
 
+***
+
+
 ## Setting up the contract between `View` and the `Presenter`
 * `Common Interface as contract` -> We create an `interface` class, The interface created has `2 nested children` `interfaces`.
 ```kotlin
@@ -92,4 +95,21 @@ class AllCreaturesPresenter(): BasePresenter<AllCreaturesContract.View>(), AllCr
 * Now we `extend` the `presenter` with `base presenter`
 * The `base presenter` has a generic parameter where we pass the interface for the view from the contract earlier we set up. 
 * Then we implement interface from the contract where we add the interface and over-ride methods of it so we can get `actions` from the `view`.
-* To send the callback to the view back from the presenter, we can access the getter method of the base presenter and access the view and defined methods in the view so that overridden methods in view are triggered as callback.
+* To send the callback to the view back from the presenter, we can access the getter method of the base presenter and access the view and defined methods in the view so that overridden methods in view are triggered as the callback.
+
+## Communicating between `presenter` and `repository`
+* To communicate this way, define an interface with certain abstract methods as needed.
+* The repository implements the interface and the methods in the `interface` are over-ridden in `repository`.
+* Pass the repository object in the constructor in the presenter.
+```kotlin
+class AllCreaturesPresenter(private val repository: CreatureRepository = RoomRepository()) : BasePresenter<AllCreaturesContract.View>(), AllCreaturesContract.Presenter {
+
+  override fun getAllCreatures(): LiveData<List<Creature>> { }
+
+  override fun clearAllCreatures() { }
+}
+```
+* Using the repository reference call the overridden methods in the repository. 
+* This enables `unit testing` since we can pass a `mock repository` during the testing instead of a real repository class.
+* But to send a callback again we can implement an interface in the presenter. Set the interface to the repository with the repository constructor and use it to delegate the callback if required. 
+* We can have a contract similar to the one that exists between the presenter and view, here also.
