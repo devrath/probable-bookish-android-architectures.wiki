@@ -9,7 +9,7 @@
 | [`MVI` specific concepts ](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#mvi-specific-concepts) |
 | [How the concept of MVI came into existence](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-the-concept-of-mvi-came-into-existence) |
 | [How MVI works](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-mvi-works) |
-| [MVI block diagram]() |
+| [Overview representation of mvi]() |
 
 ## `MVI` specific concepts 
 * Uni-directional data flow. 
@@ -25,5 +25,19 @@
 * `MVI` is closely associated with `cycle.js` from the web development world.
 
 ## How MVI works
+
+### Most important part of the Architecture - **`User`**
+<p align="center">
+  <img width = 600, height = 300 src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/user.jpeg">
+</p>
+
+* Much of the code you write in `web development` is `user focused` instead of `process intensive`.
+* `Architecture` in android usually focus on the process instead of `user`. The code gives an interface to `accept input` and `send input`.
+* Place of the `user` in `mvvm` or `mvp` is not transparent. Usually, the user is the kind of `view` in these patterns.
+
+
+### In `MVI` user takes a central role in expressing their intents(intention).
+
+## Overview representation of mvi
 
 
