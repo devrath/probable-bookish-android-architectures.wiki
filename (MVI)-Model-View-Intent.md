@@ -47,6 +47,6 @@
 * Application starts up and user starts interacting with it.
 * We call user interation intents meaning users intents on something to occur based on how they interact with the application. They might `type a text` or `click a button`.
 * Our software does something interesting using the intents(intention) of the user and models the data and the output is sent back to the user.
-* Thus there are **`intents as input**` and **`results as output`**.
+* Thus there are **`intents as input`** and **`results as output`**.
 
 ## Detailed representation of MVI
