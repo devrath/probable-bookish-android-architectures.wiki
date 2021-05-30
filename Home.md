@@ -20,6 +20,7 @@ Welcome to the probable-bookish-android-architectures wiki!
 | --------- |
 | [**````(MVP) Model View Presenter````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter) |
 | [**````(MVP) Code Summary````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/MVP-code-summary) |
+| [**````(MVP) Advantages````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)-Advantages) |
 | [**````(MVP) Pitfalls````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)-Pitfalls) |
 
 ## **`MVVM`**
