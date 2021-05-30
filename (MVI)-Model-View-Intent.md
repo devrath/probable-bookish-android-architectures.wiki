@@ -6,7 +6,7 @@
 
 | **`Contents`** |
 | ---- |
-| [`MVI` specific concepts ]() |
+| [`MVI` specific concepts ](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#mvi-specific-concepts) |
 | [MVI block diagram]() |
 
 ## `MVI` specific concepts 
