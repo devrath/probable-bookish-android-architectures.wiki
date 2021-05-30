@@ -23,5 +23,10 @@ Welcome to the probable-bookish-android-architectures wiki!
 | [**````(MVP) Pitfalls````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)-Pitfalls) |
 
 ## **`MVVM`**
-| About MVP |
+| About MVVM |
 | --------- |
+| [**````(MVVM) Model View View-Model````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Model-View-View-Model) |
+
+
+
+
