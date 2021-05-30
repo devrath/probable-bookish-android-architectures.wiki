@@ -1,1 +1,88 @@
-description
+<p align="center">
+  <img width="600" height="300" src="https://github.com/devrath/devrath/blob/master/images/important_notes.png">
+</p>
+
+## Setting up the contract between `View` and the `Presenter`
+* `Common Interface as contract` -> We create an `interface` class, The interface created has `2 nested children` `interfaces`.
+```kotlin
+interface AllCreaturesContract {
+
+  interface Presenter {
+    fun getAllCreatures(): LiveData<List<Creature>>
+    fun clearAllCreatures()
+  }
+
+  interface View {
+    fun showCreaturesCleared()
+  }
+}
+```
+* Through the `Presenter` interface view sends the action to the presenter class.
+  * We can take advantage of the android life cycle component called `LiveData` to update the view class since the `Live data` is `lifecycle aware`.
+* Through the `view` interface the presenter communicates the callback to the `view` class.
+* We have the contract implemented in the `concrete classes`. 
+* The advantage of having this is when testing we can `mock` the view interface when writing tests for the `presenter` classes.
+* Since the presenter is `not directly dependent` on `android SDK` directly, we can write pure `unit tests` for the `presenter`.
+
+## Defining the `base presenter` for the `concrete classes`
+```kotlin
+abstract class BasePresenter<V> {
+  private var view: WeakReference<V>? = null
+  fun setView(view: V) {
+    this.view = WeakReference(view)
+  }
+  protected fun getView(): V? = view?.get()
+}
+```
+* The `base presenter` has all the `common code` that all the `presenters` need to be hooked up with the `view`.
+* The `base presenter` takes the generic view `V` that the base presenter communicates with.
+* We use the `weak reference` because the concrete view is an `activity\fragment` class. We need the views to be properly garbage collected when the `activity\fragment` is properly `garbage collected`.
+* Some examples of `activity\fragment` getting destroyed is when the user leaves the screen or rotates the device.
+* We have `getter` and `setter` added in the base presenter.
+* In the setter method, we wrap the view in the `weak reference`.
+* In the getter method, we extract the view from the `weak reference`.
+
+ 
+## Setting up the contract in view and presenter
+
+```kotlin
+class AllCreaturesActivity : AppCompatActivity(), AllCreaturesContract.View {
+
+  private val presenter = AllCreaturesPresenter()
+
+  override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(savedInstanceState)
+    setContentView(view)
+    // Set the presenter here 
+    presenter.setView(this)
+  }
+
+  override fun showCreaturesCleared() {
+    // over-ridden methods of interface
+  }
+}
+```
+
+* Implement the view part of the interface from the contract and override the methods
+* Have a presenter reference globally 
+* Initialize the presenter in the `onCreate()` method and set the view using the presenter base class setter method 
+
+```kotlin
+class AllCreaturesPresenter(): BasePresenter<AllCreaturesContract.View>(), AllCreaturesContract.Presenter {
+
+  // over-ridden method - action from the view 
+  override fun getAllCreatures(): LiveData<List<Creature>> {
+    
+  }
+
+  // over-ridden method - action from the view 
+  override fun clearAllCreatures() {
+    // call-back to view 
+    getView()?.showCreaturesCleared()
+  }
+}
+```
+* Now we `extend` the `presenter` with `base presenter`
+* The `base presenter` has a generic parameter where we pass the interface for the view from the contract earlier we set up. 
+* Then we implement interface from the contract where we add the interface and over-ride methods of it so we can get `actions` from the `view`.
+* To send the callback to the view back from the presenter, we can access the getter method of the base presenter and access the view and defined methods in the view so that overridden methods in view are triggered as callback.
