@@ -43,6 +43,7 @@
 <p align="center">
   <img  width = 325, height = 300 src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/overview_representation.png">
 </p>
+
 * Application starts up and user starts interacting with it.
 * We call user interation intents meaning users intents on something to occur based on how they interact with the application. They might `type a text` or `click a button`.
 * Our software does something interesting using the intents(intention) of the user and models the data and the output is sent back to the user.
