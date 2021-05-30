@@ -10,7 +10,7 @@
 | [How the concept of MVI came into existence](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-the-concept-of-mvi-came-into-existence) |
 | [How MVI works](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-mvi-works) |
 | [Overview representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
-| [Detailed representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
+| [Detailed representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#detailed-representation-of-mvi) |
 
 ## `MVI` specific concepts 
 * Uni-directional data flow. 
@@ -41,7 +41,7 @@
 
 ## Overview representation of MVI
 <p align="center">
-  <img  width = 350, height = 300 src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/overview_representation.png">
+  <img  width = 325, height = 300 src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/overview_representation.png">
 </p>
 * Application starts up and user starts interacting with it.
 * We call user interation intents meaning users intents on something to occur based on how they interact with the application. They might `type a text` or `click a button`.
