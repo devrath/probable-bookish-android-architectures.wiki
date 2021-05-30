@@ -7,6 +7,8 @@
 | **`Contents`** |
 | ---- |
 | [`MVI` specific concepts ](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#mvi-specific-concepts) |
+| [How the concept of MVI came into existence](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#how-the-concept-of-mvi-came-into-existence) |
+| [How MVI works]() |
 | [MVI block diagram]() |
 
 ## `MVI` specific concepts 
@@ -22,6 +24,6 @@
 * Such representation fits into `mobile development applications`.
 * `MVI` is closely associated with `cycle.js` from the web development world.
 
-
+## How MVI works
 
 
