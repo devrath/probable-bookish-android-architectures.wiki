@@ -7,6 +7,7 @@ Welcome to the probable-bookish-android-architectures wiki!
 | **`2`** | [**````MVC````**](https://github.com/devrath/probable-bookish-android-architectures/wiki#mvc) |
 | **`3`** | [**````MVP````**](https://github.com/devrath/probable-bookish-android-architectures/wiki#mvp) |
 | **`4`** | [**````MVVM````**](https://github.com/devrath/probable-bookish-android-architectures/wiki#mvvm) |
+| **`5`** | [**````MVI````**](https://github.com/devrath/probable-bookish-android-architectures/wiki#mvvm) |
 
 ***
 
@@ -30,5 +31,8 @@ Welcome to the probable-bookish-android-architectures wiki!
 | [**````(MVVM) Code Summary````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary) |
 | [**````(MVVM) Advantages````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Advantages) |
 
-
-
+## **`MVI`**
+| About MVI |
+| --------- |
+| [**````(MVI) Model View Intent````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Model-View-View-Model) |
+| [**````(MVI) Code Summary````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Code-Summary) |
