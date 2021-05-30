@@ -51,5 +51,5 @@
 
 ## Detailed representation of MVI
 <p align="center">
-  <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvi_detailed.png">
+  <img src="https://github.com/devrath/probable-bookish-android-architectures/blob/main/assets/mvi_det.png">
 </p>
