@@ -7,9 +7,9 @@
 
 | **`Contents`** |
 | ---- |
-| [MVVM block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp-block-diagram) |
-| [MVVM + Repository Pattern block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp--repository-pattern-block-diagram) |
-| [Using the android architecture component in MVVM](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#using-the-android-architecture-component-in-mvp) |
+| [MVVM block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Model-View-View-Model#mvvm-block-diagram) |
+| [MVVM + Repository Pattern block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Model-View-View-Model#mvvm--repository-pattern-block-diagram) |
+| [Using the android architecture component in MVVM](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVVM)-Model-View-View-Model#using-the-android-architecture-component-in-mvvm) |
 
 
 ***
