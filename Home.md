@@ -35,4 +35,4 @@ Welcome to the probable-bookish-android-architectures wiki!
 | About MVI |
 | --------- |
 | [**````(MVI) Model View Intent````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent) |
-| [**````(MVI) Code Summary````**]() |
+| [**````(MVI) Code Summary````**](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Code-Summary) |
