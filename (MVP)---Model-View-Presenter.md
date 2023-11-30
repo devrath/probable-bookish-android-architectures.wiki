@@ -8,7 +8,7 @@ To overcome the drawbacks of `MVC` `controller` overloading with the business lo
 | [MVP block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp-block-diagram) |
 | [MVP + Repository Pattern block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp--repository-pattern-block-diagram) |
 | [Using the android architecture component in MVP](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#using-the-android-architecture-component-in-mvp) |
-| [Code Summary]() |
+| [Code Summary](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#code-summary) |
 
 </div>
 
@@ -40,11 +40,6 @@ To overcome the drawbacks of `MVC` `controller` overloading with the business lo
 * Instead of the `contract` that exists between `view` and `presenter`, We can use a `LiveData` 
 
 ***
-
-
-<p align="center">
-  <img width="600" height="300" src="https://github.com/devrath/devrath/blob/master/images/important_notes.png">
-</p>
 
 # `Code Summary`
 
