@@ -9,6 +9,7 @@ To overcome the drawbacks of `MVC` `controller` overloading with the business lo
 | [MVP + Repository Pattern block diagram](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#mvp--repository-pattern-block-diagram) |
 | [Using the android architecture component in MVP](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#using-the-android-architecture-component-in-mvp) |
 | [Code Summary](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#code-summary) |
+| [Advantages]() |
 
 </div>
 
@@ -158,3 +159,15 @@ class AllCreaturesPresenter(private val repository: CreatureRepository = RoomRep
 * This enables `unit testing` since we can pass a `mock repository` during the testing instead of a real repository class.
 * But to send a callback again we can implement an interface in the presenter. Set the interface to the repository with the repository constructor and use it to delegate the callback if required. 
 * We can have a contract similar to the one that exists between the presenter and view, here also.
+
+# `Advantages`
+* Clear separation of responsibilities between components. This separation allows for an easier understanding and maintenance of the codebase. Modularity allows you to e.g. switch to a different implementation of view component in order to completely change the application's UI, while all other components remain intact.
+* Easier testing. Since there are well-defined boundaries between components, it becomes much easier to test each component in isolation (by e.g. mocking other components).
+* Different people can work on different layers without depending on each other.
+* Low-cost Maintenance compared to MVC pattern, since fixing the bug and removing a component is easier.
+
+# `Pitfals`
+* Not every aspect of `MVP` is good because there are certain shortcomings or disadvantages in this type of pattern
+* At any moment of time, the activity gets destroyed and the reference to the view will be there in the presenter. The presenter might send a callback to the view attached to it but the view might have already been destroyed.
+  * Earlier we could call a method when onDestry of view is called in the presenter and set the view to null, But now kotlin null saftey feature prevents it.
+* Presenter code reuse is not that easy, because most of the business logic exists in the presenter and the presenter code might become large, re-using the presenter in other places will have un-necessary businees logic attached to it which might not be of use in that perticular scenario. We can have many base presenters and segrigate functionalities but it will be a tedious and better architecture is availab le instead of this to handle in a better way. 
