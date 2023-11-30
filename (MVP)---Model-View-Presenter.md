@@ -10,6 +10,7 @@ To overcome the drawbacks of `MVC` `controller` overloading with the business lo
 | [Using the android architecture component in MVP](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#using-the-android-architecture-component-in-mvp) |
 | [Code Summary](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVP)---Model-View-Presenter#code-summary) |
 | [Advantages]() |
+| [Pitfals]() |
 
 </div>
 
