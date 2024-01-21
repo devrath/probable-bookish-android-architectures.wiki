@@ -1,8 +1,8 @@
 ## Improvement from `MVI` towards a better Architecture
 * To overcome the drawbacks of `MVC` `controller` overloading with the business logic. Modifications were done to segregate it to a better representation of architecture called `Model-View-Presenter`.
 * It is a relatively new but popular approach to android application architecture.
-* `MVP` and `MVVM` are a little bit similar to `MVC` to `MVI`.
-* `MVP` and `MVVM` have `presenter` and `view-model` respectively to that of `controller` for `MVC`.
+
+<div align="center">
 
 | **`Contents`** |
 | ---- |
@@ -12,6 +12,9 @@
 | [Overview representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
 | [Detailed representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#detailed-representation-of-mvi) |
 | [Immutable State](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#immutable-state) |
+
+
+</div>
 
 ## `MVI` specific concepts 
 * Uni-directional data flow. 
