@@ -12,6 +12,7 @@
 | [Overview representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
 | [Detailed representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#detailed-representation-of-mvi) |
 | [Immutable State](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#immutable-state) |
+| [MVI - Layers](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#immutable-state) |
 
 
 </div>
@@ -59,23 +60,36 @@
 </p>
 
 * We interpret the user intents as actions that have to be taken inside our application.
-* We perform this translation from intent to action in order to take data within our application.
-* This translation will take users to the repository part, which is network-based, local storage based or both.
+* We perform this translation from intent to action to take data within our application.
+* This translation will take users to the repository part, which is network-based, local storage-based or both.
 * We use processors to perform actions on our data.
 * The processors produce a result. 
 * At this point, the user intent is translated into a result.
 * Now we need to get the results back to the user.
 
 ## Immutable State
-* Here is the idea of state comes into the picture.
+* Here is the idea of the state coming into the picture.
 * State is the current status of all the information shown to the user.
-* In the High level of android application state include `loading state`, `empty state` or `state of particular data`.
+* In the High level of Android application state includes `loading state`, `empty state`, or `state of particular data`.
 * As the events occur, the states are continuously updated based on the events that have occurred.
 * Instead of maintaining the states as mutable objects in our system, In MVI a new state is calculated for each new event that occurs.
 * **`NewState`** = **`PreviousState`** + **`Results`**
-* The process of combining the states with results is called MVI in android.
-* The new state is passed along the android app which renders the UI to the user
+* The process of combining the states with results is called MVI in Android.
+* The new state is passed along to the android app which renders the UI to the user
 * Due to this the state is never mutable, instead, it's recalculated and passed to the view for rendering.
 * one of the sources of bugs in software is mutable states. - > Now by using immutable state -> We can eliminate the source of many bugs in software using MVI.
 
-### There is always unidirectional flow dow data in the MVI
+## MVI - Layers
+## `View Layer`
+* Displays the objects in the `layout/composable`.
+* It observes the model state using `rxJava/Flow`
+
+## `Model`
+* The model represents a state, The models in the MVI should be immutable to ensure unidirectional data flow between them and other layers in the architecture
+* The `model` is what the `view` observes. The model is observed by the view.
+* Model also holds the state of the view.
+
+## `Intent`
+* The `model` receives the `intent` from the `user(view)`.
+* `Intent` in MVI means -> The intent to do something, It is not related to the Android component.
+* `Ex:` User actions.
