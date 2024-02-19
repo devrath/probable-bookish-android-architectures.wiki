@@ -12,7 +12,7 @@
 | [Overview representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#overview-representation-of-mvi) |
 | [Detailed representation of MVI](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#detailed-representation-of-mvi) |
 | [Immutable State](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#immutable-state) |
-| [MVI - Layers](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#immutable-state) |
+| [MVI - Layers](https://github.com/devrath/probable-bookish-android-architectures/wiki/(MVI)-Model-View-Intent#mvi---layers) |
 
 
 </div>
