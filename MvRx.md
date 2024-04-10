@@ -68,5 +68,13 @@ data class UserState(
 * Placing logic as a derived property like `pointsUntilHighScore` or `isHighScore` means that, You can subscribe to changes to just these derived properties, It will never be out of sync with the underlying state.
 
 ### `MavericksViewModel`
+* It is responsible for updating the state.
+* It is responsible for exposing the stream of states that other classes subscribe to.
+* It is similar to `JetpackViewModels` condition being generic on a `MavericksState` class.
+* Updating the state involves, From within a viewModel, you call `setState { copy(yourProp = newValue) }`.
+* `copy` comes from the state class being a `data class`.
+* The lambda is not executed synchronously. It is put on a queue and run on a background thread.
+* Handling asynchronous operations with ease was one of the primary goals of Mavericks.
 
 
+### `MavericksView`
