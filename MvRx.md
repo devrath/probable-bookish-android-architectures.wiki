@@ -34,7 +34,7 @@ class CounterFragment : Fragment(R.layout.counter_fragment), MavericksView {
 Mastering Mavericks only requires using three classes
 * [`MavericksState`](https://github.com/devrath/probable-bookish-android-architectures/wiki/MvRx#mavericksstate)
 * [`MavericksViewModel`](https://github.com/devrath/probable-bookish-android-architectures/wiki/MvRx#mavericksviewmodel)
-* `MavericksView`
+* [`MavericksView`](https://github.com/devrath/probable-bookish-android-architectures/wiki/MvRx#mavericksview)
 
 ### `MavericksState`
 * This is the first step in creating a Screen by modeling it as a function of state.
