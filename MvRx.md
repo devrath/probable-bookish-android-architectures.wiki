@@ -32,7 +32,7 @@ class CounterFragment : Fragment(R.layout.counter_fragment), MavericksView {
 
 ## `Core Concepts`
 Mastering Mavericks only requires using three classes
-* `MavericksState`
+* [`MavericksState`](https://github.com/devrath/probable-bookish-android-architectures/wiki/MvRx#mavericksstate)
 * `MavericksViewModel`
 * `MavericksView`
 
