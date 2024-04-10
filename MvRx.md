@@ -78,3 +78,9 @@ data class UserState(
 
 
 ### `MavericksView`
+* It is where you render your state class to the screen.
+* Most of the time, It will be a fragment but it doesn't have to be.
+* By implementing the `MavericksView`, We get access to 
+  * `MavericksViewModel` using view model delegates.
+  * We will automatically be able to subscribe from changes and call `invalidate()`.
+  * `Overriding` the `invalidate()` function so that whenever the state changes the view is notified here.
