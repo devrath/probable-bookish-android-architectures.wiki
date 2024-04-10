@@ -37,5 +37,6 @@ Mastering Mavericks only requires using three classes
 * `MavericksView`
 
 ### `MavericksState`
-
+* This is the first step in creating a Screen by modeling it as a function of state.
+* The Mavericks state doesn't do anything but signal the intention of your class to be used as a state. 
 
