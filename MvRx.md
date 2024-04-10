@@ -36,6 +36,6 @@ Mastering Mavericks only requires using three classes
 * `MavericksViewModel`
 * `MavericksView`
 
-
+### `MavericksState`
 
 
