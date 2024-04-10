@@ -39,4 +39,34 @@ Mastering Mavericks only requires using three classes
 ### `MavericksState`
 * This is the first step in creating a Screen by modeling it as a function of state.
 * The Mavericks state doesn't do anything but signal the intention of your class to be used as a state. 
+* Ensuring the state class is a `data class`.
+* Uses only immutable properties.
+* All the properties have a default value so that it can be immediately loaded.
+
+```kotlin
+data class UserState(
+    val score: Int = 0,
+    val previousHighScore: Int = 150,
+    val livesLeft: Int = 99,
+) : MavericksState
+```
+
+* You can create `derived properties`, The `derived properties` are the properties inside the body of your state class.
+
+```kotlin
+data class UserState(
+    val score: Int = 0,
+    val previousHighScore: Int = 150,
+    val livesLeft: Int = 99,
+) : MavericksState {
+    // Properties inside the body of your state class are "derived".
+    val pointsUntilHighScore = (previousHighScore - score).coerceAtLeast(0)
+    val isHighScore = score >= previousHighScore
+}
+```
+
+* Placing logic as a derived property like `pointsUntilHighScore` or `isHighScore` means that, You can subscribe to changes to just these derived properties, It will never be out of sync with the underlying state.
+
+
+
 
