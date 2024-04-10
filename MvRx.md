@@ -33,7 +33,7 @@ class CounterFragment : Fragment(R.layout.counter_fragment), MavericksView {
 ## `Core Concepts`
 Mastering Mavericks only requires using three classes
 * [`MavericksState`](https://github.com/devrath/probable-bookish-android-architectures/wiki/MvRx#mavericksstate)
-* `MavericksViewModel`
+* [`MavericksViewModel`]()
 * `MavericksView`
 
 ### `MavericksState`
@@ -67,6 +67,6 @@ data class UserState(
 
 * Placing logic as a derived property like `pointsUntilHighScore` or `isHighScore` means that, You can subscribe to changes to just these derived properties, It will never be out of sync with the underlying state.
 
-
+### `MavericksViewModel`
 
 
